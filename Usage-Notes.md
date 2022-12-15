@@ -19,3 +19,5 @@ Have removed Netdisco install script from oob-mgmt-server.
 The provisioning from oob-mgmt-server is super unreliable, so do this a few times until it works:
 
 `VAGRANT_VAGRANTFILE=./oob-mgmt-server.Vagrantfile vagrant up --provision`
+
+Can bootstrap discovery from `192.168.0.11`
