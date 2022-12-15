@@ -21,3 +21,7 @@ The provisioning from oob-mgmt-server is super unreliable, so do this a few time
 `VAGRANT_VAGRANTFILE=./oob-mgmt-server.Vagrantfile vagrant up --provision`
 
 Can bootstrap discovery from `192.168.0.11`
+
+Add to `deployment.yml`:
+
+`discover_no: 'group:__LOCAL_ADDRESSES__'`
